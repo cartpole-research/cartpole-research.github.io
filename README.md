@@ -1,6 +1,6 @@
-# Carpole Research
+# Cartpole Research
 
-A lightweight, responsive landing page for Carpole Research. The site is plain HTML and CSS, with no build step.
+A lightweight, responsive landing page for Cartpole Research. The site is plain HTML and CSS, with no build step.
 
 ## Publish with GitHub Pages
 
@@ -8,4 +8,4 @@ A lightweight, responsive landing page for Carpole Research. The site is plain H
 2. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source.
 3. The workflow in `.github/workflows/pages.yml` will deploy the site. The live URL appears in the workflow run and in **Settings → Pages**.
 
-Update the GitHub links in `index.html` to point to the Carpole Research organization or project repository before publishing.
+Update the GitHub links in `index.html` to point to the Cartpole Research organization or project repository before publishing.
